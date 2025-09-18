@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Tarun2840/simple-cart.git/static/css/main.39339f13.css",
+    "main.js": "/Tarun2840/simple-cart.git/static/js/main.51b7ccb0.js",
+    "static/js/453.d10e3d6d.chunk.js": "/Tarun2840/simple-cart.git/static/js/453.d10e3d6d.chunk.js",
+    "index.html": "/Tarun2840/simple-cart.git/index.html",
+    "main.39339f13.css.map": "/Tarun2840/simple-cart.git/static/css/main.39339f13.css.map",
+    "main.51b7ccb0.js.map": "/Tarun2840/simple-cart.git/static/js/main.51b7ccb0.js.map",
+    "453.d10e3d6d.chunk.js.map": "/Tarun2840/simple-cart.git/static/js/453.d10e3d6d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.39339f13.css",
+    "static/js/main.51b7ccb0.js"
+  ]
+}
